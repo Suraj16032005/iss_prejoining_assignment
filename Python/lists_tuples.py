@@ -39,7 +39,9 @@ print(a)
 ###############TUPLES###################
 
 c=(10,20,30,40,50)
+print(c)
 d=('suraj', "nair", 10, 21, True) 
+print(d)
 
 # c.append(60)
 #  # this will give an error because tuples are immutable
