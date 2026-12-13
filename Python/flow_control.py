@@ -73,7 +73,7 @@ for i in range(1, 6):
     print(i)
 
 
-age=input("Enter your age: ")
+age=(int)(input("enter your age: "))
 
 if age >= 18:
     pass
