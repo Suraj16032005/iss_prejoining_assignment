@@ -1,0 +1,30 @@
+
+{
+    "college": "SPIT",
+    "students": [
+        {
+            "id": 101,
+            "name": "Rahul",
+            "age": 21,
+            "department": "CSE",
+            "skills": ["Java", "Python", "SQL"],
+            "placed": true
+        },
+        {
+            "id": 102,
+            "name": "Amit",
+            "age": 22,
+            "department": "IT",
+            "skills": ["HTML", "CSS", "JavaScript"],
+            "placed": false
+        },
+        {
+            "id": 103,
+            "name": "Priya",
+            "age": 21,
+            "department": "CSE",
+            "skills": ["Java", "React", "MongoDB"],
+            "placed": true
+        }
+    ]
+}
